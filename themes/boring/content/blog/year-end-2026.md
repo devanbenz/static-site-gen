@@ -1,8 +1,8 @@
 ---
 title: "Year in Review 2026"
 title_slug: "year-end-2026"
-date: 2026-12-16T18:50:58-06:00
-description: "Review of 2026 themes and stuff that I did"
+date: 2026-12-14T18:50:58-06:00
+description: "Review of 2026: Themes and achievements"
 ---
 
 That's a wrap! 2026 is coming to a close, and what a year it was. 
