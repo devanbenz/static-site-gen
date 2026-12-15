@@ -26,7 +26,7 @@ Earlier in the year, I wanted to explore things outside of my current interests 
 > 1. Game development
 > 2. Building a small autograd library with Python
 
-First, I tried my hand at some game development. This did not stick at all. Unfortunately, I didn't really find myself going too deep. I had also mentioned attempting to learn a bit about AI fundamentals. This, on the other hand, did stick. I finished building a basic POC for an autograd engine in Rust. I also convinced my reading group to read through an ML book. So, while exploring that topic, I learned a ton of linear algebra fundamentals and read some really cool stuff, including [The Hundred-Page LM Book](), [Attention Is All You Need](), [Build a Simple Deep Learning Library](), and [the Mooncake paper](). This was a really hard, technically creative endeavor. 
+First, I tried my hand at some game development. This did not stick at all. Unfortunately, I didn't really find myself going too deep. I had also mentioned attempting to learn a bit about AI fundamentals. This, on the other hand, did stick. I finished building a basic POC for an autograd engine in Rust. I also convinced my reading group to read through an ML book. So, while exploring that topic, I learned a ton of linear algebra fundamentals and read some really cool stuff, including [The Hundred-Page LM Book](https://thelmbook.com/), [Attention Is All You Need](https://arxiv.org/abs/1706.03762), [Build a Simple Deep Learning Library](https://zekcrates.quarto.pub/deep-learning-library/), and [the Mooncake paper](https://arxiv.org/abs/2407.00079). This was a really hard, technically creative endeavor. 
 
 I think I will still try my hand at game development someday, but sadly, there is just so much going on in the problem space related to systems things that I continue to be drawn to that area of personal research. 
 
@@ -52,7 +52,9 @@ From my previous post:
 
 I ran the same 10k this year, and my results were great! In 2025 I finished in 1:53:36. This year I finished in 1:35:59. Nearly 20 minutes faster! 
 
-My wife and I continued our fitness journey far beyond this race. I've continued running and incorporated strength training into the mix too. We tend to go to the gym 4-5 days a week and run outside when we can. In March of 2026, I weighed myself for the first time in *I don't really know how many years* to find that I was around 275 pounds. This week I weigh 232 pounds. Two recent running achievements I am personally proud of:
+My wife and I continued our fitness journey far beyond this race. I've continued running and incorporated strength training into the mix too. We tend to go to the gym 4-5 days a week and run outside when we can. In March of 2026, I weighed myself for the first time in *I don't really know how many years* to find that I was around 275 pounds. This week I weigh 232 pounds. It feels immensely good to get that weight off and continue to get healthier every day. 
+
+Two recent running achievements I am personally proud of:
 
 - 32-minute 5k
 - 4-mile run @ 10:32/mile 
@@ -88,7 +90,7 @@ I'd like to highlight things that I read this year, lectures I found interesting
 
 #### Books
 - [Database Internals](https://www.oreilly.com/library/view/-/9781492040330), Petrov: consensus chapters on ZAB, Paxos, Multi-Paxos, Raft and Spanner
-- [Build a Simple Deep Learning Library](https://zekcrates.quarto.pub/deep-learning-library/), zekcrates (partial)
+- [Build a Simple Deep Learning Library](https://zekcrates.quarto.pub/deep-learning-library/), zekcrates
 - [The Hundred-Page Language Models Book](https://thelmbook.com/), Burkov (Systems Club reading group)
 
 #### Blogs & articles
